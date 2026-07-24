@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1032872721259",
+    "project_id": "edutips-889b9",
+    "storage_bucket": "edutips-889b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032872721259:android:74d62bdc9be3522a6aaa2e",
+        "android_client_info": {
+          "package_name": "com.aistudio.towfikedutips.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTCKRTuuQXnmWly9wW1X9UcwIJq4KRdtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032872721259:android:74d62bdc9be3522a6aaa2e",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTCKRTuuQXnmWly9wW1X9UcwIJq4KRdtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
