@@ -1,0 +1,6 @@
+{
+  "name": "Towfik Edutips",
+  "description": "Comprehensive Educational App for Towfik Edutips with Class & Subject modules, Study Notes, Practice Quizzes, and Admin management powered by Firebase Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
